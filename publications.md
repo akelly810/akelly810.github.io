@@ -3,7 +3,7 @@ layout: page
 title: Publications and Talks
 ---
 
-[Publications](#publications) · [Talks](#talks) · [Computing Allocations](#computing-allocations)
+[Publications](#publications) · [Talks](#talks) · [Grants](#grants)
 
 ## Publications
 ### 2026
@@ -51,7 +51,11 @@ title: Publications and Talks
 - **KU Leuven CmPA Seminar** (23 May 2025).
   *"Time-dependent simulation of thermal instability in 1D coronal loop models"*
 
-## Computing Allocations
+## Grants
+- **FWO PhD Fellowship (Fundamental Research)**, Fellow (from 1 Nov 2026).
+  *"Emergence of Prominence Fine Structure: From MHD Spectra to GPU-Accelerated 3D Simulations"*
+  Fellowship 11ABO27N.
+
 - **VSC Tier-1 Compute**, Grant holder (from 3 Nov 2026).
   *"Three-dimensional magnetic reconnection in the solar corona with GPU-accelerated MHD simulations"*
   30,336 GPU hours and 276,480 CPU hours (project T1CD-26A3116).
